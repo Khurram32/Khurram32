@@ -49,11 +49,17 @@ location: India
 focus: [Machine Learning, Deep Learning, Full Stack Engineering, Product Thinking]
 ```
 
-I'm an engineer who works across the full stack of intelligent systems — from **U-Net CNN segmentation pipelines** and **XGBoost classification models** in medical imaging, to **production-grade full stack applications** built with React, Node.js, and REST APIs. My research on liver tumor characterization was published in a **Scopus-indexed Elsevier journal**, and I bring that same rigor — data-driven, evaluation-first, reproducible — into every system I build.
+I'm an engineer who works across the full stack of intelligent systems — from **U-Net CNN segmentation pipelines** and **XGBoost classification models** in medical imaging, to **production-grade full stack applications** built with React, Node.js, and REST APIs. My research on liver tumor characterization was published in a **Scopus-indexed Elsevier journal** — [read the paper here](https://www.sciencedirect.com/science/article/pii/S1877050926014924) — and I bring that same rigor — data-driven, evaluation-first, reproducible — into every system I build.
 
 I care about **product engineering**: not just training a model or shipping an endpoint, but understanding the problem, engineering the pipeline, benchmarking rigorously, and delivering something that scales and holds up under real-world conditions.
 
 **🎯 Open To:** AI/ML Engineer roles · Full Stack Developer roles · SDE Internships · Research Collaborations · Open Source Contributions
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Khurram32/Khurram32/main/assets/ascii_portrait.svg" width="100%"/>
+
+</div>
 
 ---
 
@@ -119,6 +125,7 @@ A dual-stage computational pipeline for liver tumor characterization from CT sca
 | **Performance** | Improved segmentation accuracy and diagnostic reliability across test sets |
 | **Security** | Local preprocessing pipeline, no PHI transmitted externally |
 | **Impact** | Published research demonstrating viability of hybrid AI in clinical imaging |
+| **Publication** | [Dual-Stage Computational Approach for Liver Tumor Characterization — ScienceDirect](https://www.sciencedirect.com/science/article/pii/S1877050926014924) |
 | **Repository** | [github.com/Khurram32](https://github.com/Khurram32) |
 
 **Engineering Notes:** Stage one uses a U-Net CNN for pixel-level spatial segmentation of liver regions and tumor boundaries from CT imagery. Stage two extracts engineered features from segmented regions and feeds them into an XGBoost classifier for tumor characterization. This hybrid architecture — deep learning for spatial understanding, gradient boosting for structured classification — outperformed single-model baselines and formed the basis of the published paper *"Dual-Stage Computational Approach for Liver Tumor Characterization."*
@@ -189,7 +196,7 @@ Conducted quantitative research and statistical analysis on real-world survey da
 | Recognition | Details |
 |---|---|
 | 🥇 **Top 5 Finish** | GDG (Google Developer Group) Eureka Hackathon 2025 — among 200+ participants |
-| 📄 **Scopus-Indexed Publication** | Elsevier ScienceDirect, FTNCT 2024 — Dual-Stage Liver Tumor Characterization |
+| 📄 **Scopus-Indexed Publication** | Elsevier ScienceDirect, FTNCT 2024 — [Dual-Stage Liver Tumor Characterization](https://www.sciencedirect.com/science/article/pii/S1877050926014924) |
 | 👥 **Management Lead** | College Programming Club — event planning & cross-functional team coordination |
 | ☁️ **6 Skill Badges** | Google Cloud Skill Boost Arcade Certification Zone (2025) |
 | 🛡️ **ICRITO 2025 Workshop** | Security Operations Center — SOC architecture, threat monitoring, incident response |

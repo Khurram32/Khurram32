@@ -1,14 +1,45 @@
+
 name: Contribution snake
 on:
   schedule:
     - cron: "17 2 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
 permissions:
   contents: write
 jobs:
   snake:
     runs-on: ubuntu-latest
     steps:
+      - name: Draw activity graph
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LOGIN: ${{ github.repository_owner }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          q = 'query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}'
+          req = urllib.request.Request('https://api.github.com/graphql',
+              json.dumps({'query': q, 'variables': {'u': os.environ['LOGIN']}}).encode(),
+              {'Authorization': 'bearer ' + os.environ['TOKEN']})
+          weeks = json.load(urllib.request.urlopen(req))['data']['user']['contributionsCollection']['contributionCalendar']['weeks']
+          days = [d for w in weeks for d in w['contributionDays']][-31:]
+          top = max(1, max(d['contributionCount'] for d in days))
+          pts = [(40 + i * 770 / (len(days) - 1), 170 - d['contributionCount'] * 110 / top) for i, d in enumerate(days)]
+          line = ' '.join(f'{x:.1f},{y:.1f}' for x, y in pts)
+          dots = ''.join(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3" fill="#D9C7A7"/>' for x, y in pts)
+          svg = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 210" font-family="sans-serif" font-size="13" fill="#D6DCE4">'
+                 '<rect width="850" height="210" rx="8" fill="#1F2A37"/>'
+                 '<text x="40" y="32" font-size="16">Contributions, last 31 days</text>'
+                 f'<text x="810" y="32" text-anchor="end">busiest day: {max(d["contributionCount"] for d in days)}</text>'
+                 f'<polygon points="40,170 {line} 810,170" fill="#8FAE93" opacity="0.18"/>'
+                 f'<polyline points="{line}" fill="none" stroke="#8FAE93" stroke-width="2"/>{dots}'
+                 f'<text x="40" y="194">{days[0]["date"]}</text>'
+                 f'<text x="810" y="194" text-anchor="end">{days[-1]["date"]}</text></svg>')
+          os.makedirs('dist', exist_ok=True)
+          open('dist/activity.svg', 'w').write(svg)
+          PY
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}

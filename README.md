@@ -22,7 +22,7 @@ I build machine learning pipelines from raw data to honest evaluation: **medical
 | | |
 |---|---|
 | 🎓 **Studying** | MCA (AI/ML) + BCA, integrated dual degree, Amity University Noida (2022–2027) |
-| 📘 **Also** | MBA, General Management, AMU CDOE (2024–2027) |
+| 📘 **Also** | MBA, General Management, AMU CDOE (2025–2027) |
 | 📄 **Published** | *Procedia Computer Science* (Elsevier, Scopus-indexed) |
 | 🎯 **Looking for** | ML Engineer, Data Scientist and AI Research internships or entry-level roles |
 

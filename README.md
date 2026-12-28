@@ -160,14 +160,6 @@ open_to:   [ML and data internships, research collaboration]
 ---
  
 <div align="center">
- 
-**Coding profiles:** [LeetCode](https://leetcode.com/Khurram32) · [CodeChef](https://www.codechef.com/users/Khurram32)
- 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6B8F71,45:3E5C76,100:1F2A37&height=110&section=footer" alt="" />
- 
-</div>
-
-<div align="center">
 
 **Coding profiles:** [LeetCode](https://leetcode.com/Khurram32) · [GeeksforGeeks](https://auth.geeksforgeeks.org/user/Khurram32) · [HackerRank](https://www.hackerrank.com/Khurram32) · [CodeChef](https://www.codechef.com/users/Khurram32)
 
